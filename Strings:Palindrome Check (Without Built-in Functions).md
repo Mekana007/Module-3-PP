@@ -13,8 +13,22 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+```python
+a = "google"
+b = a[::-1]
+
+if a == b:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
+```
 
 ## Output
 
+```
+Not a Palindrome
+```
+
 ## Result
+
+Thus, the Python program to check whether the given string is a palindrome using string slicing was executed successfully.
